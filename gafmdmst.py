@@ -266,7 +266,7 @@ def elitism_f(population, fitness, n):
 
 #o algoritmo genético propriamente dito
 def genetic_algorithm(n_centrais, n_terminais, min_deg, size_pop, edges,
-                      generations=150, mutation_tax=0.8, elitismo_n=2):
+                      generations=120, mutation_tax=0., elitismo_n=6):
 
     # cria uma população inicial
     population = initialize_population(size_pop, n_centrais, min_deg, n_terminais, edges)
@@ -351,7 +351,7 @@ edges = [
     (303,9,23),(79,9,24),(517,9,25)
 ]
 
-population, best_fit = genetic_algorithm(k, n_terminals, d, 1000, edges)
+population, best_fit = genetic_algorithm(k, n_terminals, d, 1200, edges)
 
 # print(population)
 
